@@ -1,16 +1,17 @@
-## Hi there 👋
+# Kris Karras
 
-<!--
-**kkarras/kkarras** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior full stack engineer with 25+ years building production web apps.
+I work in TypeScript, React, Next.js, Node.js, PostgreSQL and Python,
+with AI tools like Claude and Cursor.
 
-Here are some ideas to get you started:
+## Recent work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[CattleDeal](https://cattledeal.com)**: a multi-tenant app for cattle deals, from contract to invoice. I'm the sole engineer. Includes QuickBooks and e-signature integrations and an AI assistant built on the Claude API with tool calling and evals.
+
+**[YGG Play](https://yggplay.fun)**: founding front-end engineer on a gaming platform, through two generations (2022 to 2026).
+
+**[Klixbot](https://klixbot.com)**: my photo booth company. I built the software in Python, plus the hardware.
+
+**[kriskarras.com](https://kriskarras.com)**: my portfolio.
+
+Code for client and company projects is private.
