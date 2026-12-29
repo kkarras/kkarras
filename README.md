@@ -14,4 +14,6 @@ with AI tools like Claude and Cursor.
 
 **[kriskarras.com](https://kriskarras.com)**: my portfolio.
 
+**[Hudson Valley Helical Piles](https://hvhelicalpiles.com)**: designed the brand and built the website, including an estimate request form with conditional logic and server-side validation.
+
 Code for client and company projects is private.
