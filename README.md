@@ -14,6 +14,6 @@ with AI tools like Claude and Cursor.
 
 **[kriskarras.com](https://kriskarras.com)**: my portfolio.
 
-**[Hudson Valley Helical Piles](https://hvhelicalpiles.com)**: designed the brand and built the website, including an estimate request form with conditional logic and server-side validation.
+**Client websites**: [Hudson Valley Helical Piles](https://hvhelicalpiles.com) (brand and website) and [Clagg Cattle Co.](https://claggcattleco.com) (website with contact form and analytics).
 
 Code for client and company projects is private.
